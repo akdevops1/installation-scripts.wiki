@@ -1,3 +1,3 @@
-(hello)[http://google.com]
+[hello]( http://google.com)
 scm
 shell scripting
